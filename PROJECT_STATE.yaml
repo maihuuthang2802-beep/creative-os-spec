@@ -1,0 +1,70 @@
+project:
+  name: Creative OS Engineering Specification
+
+release:
+  current: v0.1.0
+  name: Creative OS Constitution
+  date: "2026-07-02"
+  manifest: RELEASE_MANIFEST.yaml
+
+constitution:
+  locked: true
+  documents:
+    - ADR-001
+    - ADR-002
+    - SPEC-001
+    - SPEC-OBJECT-001
+    - SPEC-OBJECT-002
+    - SPEC-OBJECT-003
+    - SPEC-OBJECT-004
+    - SPEC-OBJECT-005
+    - SPEC-OBJECT-006
+
+epic:
+  current: EPIC-002
+  completed:
+    - EPIC-001
+
+next_capability:
+  Knowledge Graph
+
+current_task:
+  SPEC-GRAPH-001 RelationshipEdge
+
+draft: []
+
+next:
+
+  - SPEC-GRAPH-001
+
+  - SPEC-GOVERNANCE-001
+
+architecture:
+
+  kernel: locked
+
+  object_model: locked
+
+  identity: locked
+
+  versioning: locked
+
+  metadata: locked
+
+  contract: locked
+
+  admission: locked
+
+  governance: locked
+
+  graph: pending
+
+  api: pending
+
+  store: pending
+
+  validation: pending
+
+  renderer: pending
+
+implementation: false

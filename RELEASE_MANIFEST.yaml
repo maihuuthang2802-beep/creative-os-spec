@@ -1,0 +1,119 @@
+release_version: v0.1.0
+
+release_name: Creative OS Constitution
+
+release_date: "2026-07-02"
+
+epic_completed: EPIC-001
+
+locked_documents:
+
+  - id: ADR-001
+    title: Object-Oriented Specification Kernel
+    path: adr/ADR-001-Object-Oriented-Specification-Kernel.md
+    layer: constitution
+
+  - id: ADR-002
+    title: Lifecycle and Approval Authority
+    path: adr/ADR-002-Lifecycle-and-Approval-Authority.md
+    layer: constitution
+    amendments:
+      - ADR-002-PATCH-001
+
+  - id: SPEC-001
+    title: Creative OS Kernel Specification
+    path: specs/SPEC-001-Creative-OS-Kernel-Specification.md
+    layer: constitution
+
+  - id: SPEC-OBJECT-001
+    title: Kernel Object Specification
+    path: specs/object/SPEC-OBJECT-001-Kernel-Object-Specification.md
+    layer: constitution
+
+  - id: SPEC-OBJECT-002
+    title: Object Identity and Namespace
+    path: specs/object/SPEC-OBJECT-002-Object-Identity-and-Namespace.md
+    layer: constitution
+
+  - id: SPEC-OBJECT-003
+    title: Object Versioning
+    path: specs/object/SPEC-OBJECT-003-Object-Versioning.md
+    layer: constitution
+
+  - id: SPEC-OBJECT-004
+    title: Object Metadata
+    path: specs/object/SPEC-OBJECT-004-Object-Metadata.md
+    layer: constitution
+
+  - id: SPEC-OBJECT-005
+    title: Object Contract
+    path: specs/object/SPEC-OBJECT-005-Object-Contract.md
+    layer: constitution
+
+  - id: SPEC-OBJECT-006
+    title: Object Admission Policy
+    path: specs/object/SPEC-OBJECT-006-Object-Admission-Policy.md
+    layer: constitution
+
+draft_documents: []
+
+release_records:
+
+  - path: milestones/MS-001-Object-Foundation-Summary.md
+    role: milestone-closure
+
+  - path: REPOSITORY_HEALTH_REPORT.md
+    role: release-audit
+
+future_epics:
+
+  - id: EPIC-002
+    capability: Knowledge Graph
+    entry_spec: SPEC-GRAPH-001
+
+  - id: EPIC-003
+    capability: Kernel API
+    entry_spec: SPEC-KERNEL-API-001
+
+  - id: EPIC-004
+    capability: Object Store
+    entry_spec: SPEC-STORE-001
+
+  - id: EPIC-005
+    capability: Validation Pipeline
+    entry_spec: SPEC-VALIDATION-001
+
+  - id: EPIC-006
+    capability: Rendering
+    entry_spec: SPEC-RENDER-001
+
+  - id: GOVERNANCE-TRACK
+    capability: Governance Operationalization
+    entry_spec: SPEC-GOVERNANCE-001
+    additional:
+      - Root Authority Continuity ADR
+      - SPEC-EVENT-001
+
+minimum_required_release: v0.1.0
+
+compatibility:
+
+  baseline: v0.1.0 is the permanent baseline; all future work depends on it.
+
+  locked_document_changes: >
+    Content changes to locked documents require constitutional amendment
+    per ADR-002 (Class C transition; supersession by successor document).
+    Amendments require at minimum a MINOR release.
+
+  additive_changes: >
+    New specifications, epics, and capability layers are additive and must
+    extend, never contradict, the constitution.
+
+  rendered_artifacts: >
+    Generated artifacts carry no compatibility guarantees; only canonical
+    specification content is guaranteed (ADR-001).
+
+  vocabulary: >
+    Lifecycle states, Kernel primitives, authority roles, and impact classes
+    defined in the constitution are stable vocabulary; future documents must
+    use them unchanged.
